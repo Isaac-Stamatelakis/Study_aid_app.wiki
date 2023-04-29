@@ -25,8 +25,12 @@ As a user I want to connect with classmates in the same class <br>
 As a user I want to add friends <br>
 As a user I want to share quizzes, notes, flashcards with my friends <br>
 As a user I want to share quizzes, notes, flashcards with my classmates <br>
+As a user I want to share quizzes, notes, flashcards in study groups <br>
 As a user I want to review quizzes I take <br>
 As a user I want to view other peoples profiles <br>
 As a user I want to create study groups <br>
+As a user I want to chat in study groups <br>
+As a user I want to remove people from study groups <br>
+As a user I want to name study groups <br>
 
 
