@@ -1,5 +1,5 @@
-May 5 <br> 
-May 12 <br>
+May 5 UI and Storyboards, Tab Manager, Basic UI Implementaion <br> 
+May 12 Database, User Profiles, <br>
 May 19 <br>
 May 27 <br>
 June 2 <br>
